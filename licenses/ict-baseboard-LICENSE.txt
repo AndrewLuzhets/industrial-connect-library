@@ -1,0 +1,10 @@
+Copyright © 2026 NVIDIA Corporation.
+
+The NVIDIA-authored dataset packaging and derived OpenUSD assets in this
+package are licensed under the Creative Commons Attribution 4.0 International
+license (CC BY 4.0):
+
+https://creativecommons.org/licenses/by/4.0/
+
+The upstream PCB design is licensed separately under Apache License 2.0. See
+LICENSE-upstream and NOTICE for its license and attribution information.
